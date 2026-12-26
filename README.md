@@ -91,6 +91,32 @@ The GPO "U-DriveMaps" is linked to the Users OU and uses Group Policy Preference
 - After logging in as m.weber, drive I: appeared automatically
 - Ping from the clients network reaches the internet and DC01. A TTL of 127 shows that the packets passed through exactly one router.
 
+## Screenshots
+
+Router and firewall
+
+![Forward chain with the five firewall rules](screenshots/04-firewall-forward-rules.png)
+
+![DHCP relay on the clients port](screenshots/05-dhcp-relay.png)
+
+Domain and Group Policy
+
+![OU structure in Active Directory](screenshots/06-ad-ou-structure.png)
+
+![Drive maps in the GPO U-DriveMaps](screenshots/10-gpo-drive-maps.png)
+
+Access control and client
+
+![Effective access of m.weber on the IT folder](screenshots/12-effective-access-weber.png)
+
+![DHCP lease on CL01, received through the relay](screenshots/13-client-dhcp-lease.png)
+
+![Access denied for m.weber on the Sales share](screenshots/14-access-denied-sales.png)
+
+![Drive I: mapped automatically by Group Policy](screenshots/15-mapped-drive-i.png)
+
+The folder screenshots contains the remaining images, such as the router interfaces and addresses, the NAT rule, group membership, DHCP scope options, DNS forwarders and the NTFS permissions.
+
 ## Problems I ran into
 
 **1. Server reached the router but not the internet.**
